@@ -1,18 +1,20 @@
-# DoItRight - Your Daily Task Planner
+# DoItRight – Your Daily Task Planner
 
-A simple and responsive Todo List application built using React and Tailwind CSS to help users manage their daily tasks efficiently. This project allows users to add, edit, delete, and mark tasks as completed, providing an easy-to-use interface for organizing everyday activities. It also uses browser Local Storage to save tasks, ensuring that your todos remain available even after refreshing the page.
+DoItRight is a responsive Todo List application built with React and Tailwind CSS. It helps users organize and manage their daily tasks with a simple and user-friendly interface.
+
+## Live Demo
+
+**[Visit DoItRight](https://biswa04.github.io/DoItRight/)**
 
 ## Features
 
-- Add new daily tasks.
-- Edit existing tasks.
-- Delete unwanted tasks.
-- Mark tasks as completed using checkboxes.
-- Show or hide completed tasks.
-- Automatically save todos in browser Local Storage.
-- Maintain task data even after refreshing the page.
-- Clean and user-friendly interface.
-- Responsive layout for different screen sizes.
+- **Add Tasks:** Easily add new tasks to your daily list.
+- **Edit Tasks:** Update existing tasks whenever needed.
+- **Delete Tasks:** Remove tasks that are no longer required.
+- **Mark as Completed:** Track completed and pending tasks.
+- **Show/Hide Completed Tasks:** Toggle the visibility of finished tasks.
+- **Local Storage:** Automatically save tasks in the browser so they remain available after refreshing or reopening the website.
+- **Responsive Design:** Access the application across different screen sizes.
 
 ## Technologies Used
 
@@ -23,36 +25,83 @@ A simple and responsive Todo List application built using React and Tailwind CSS
 - React Icons
 - UUID
 - Browser Local Storage
+- Git & GitHub
+- GitHub Actions
+- GitHub Pages
 
-## How to Run Locally
+## Getting Started
 
-1. Clone this repository.
-2. Open the project folder in VS Code.
-3. Open the terminal in the project directory.
-4. Install the required dependencies:
+Follow these steps to run the project locally.
 
-   ```bash
-   npm install
-   ```
+### 1. Clone the Repository
 
-5. Start the development server:
+```bash
+git clone https://github.com/Biswa04/DoItRight.git
+```
 
-   ```bash
-   npm run dev
-   ```
+### 2. Navigate to the Project Directory
 
-6. Open the local URL provided by Vite in your browser.
-7. Start managing your daily tasks with DoItRight!
+```bash
+cd DoItRight
+```
 
-## Important Information
+### 3. Install Dependencies
 
-- DoItRight is a personal Todo List project developed for educational and learning purposes.
-- Tasks are stored in the browser's Local Storage.
-- Task data is saved locally in the user's browser and is not synchronized across different devices or browsers.
-- Clearing browser data or Local Storage may permanently remove saved tasks.
-- This project does not require user registration or login.
-- No personal information or account credentials are collected or transmitted.
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to access the application.
+
+## Production Build
+
+To generate an optimized production build, run:
+
+```bash
+npm run build
+```
+
+The production-ready files will be generated inside the `dist` folder.
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Deployment
+
+This project is deployed using **GitHub Pages** with **GitHub Actions**.
+
+- The deployment workflow is configured in `.github/workflows/deploy.yml`.
+- Whenever changes are pushed to the `main` branch, GitHub Actions automatically installs dependencies, builds the project, and deploys the generated `dist` folder.
+- GitHub Pages hosts the deployed website.
+
+**Live Website:** https://biswa04.github.io/DoItRight/
+
+## Data Storage
+
+DoItRight uses browser Local Storage to save tasks.
+
+- Tasks are stored locally in the visitor's browser.
+- No backend server or database is required.
+- Tasks are not synchronized across different devices or browsers.
+- Clearing browser storage may remove saved tasks.
+
+## Project Purpose
+
+This project was developed as a learning project to practice React.js, component-based development, state management, browser Local Storage, Tailwind CSS, and automated deployment using GitHub Actions.
 
 ## Author
 
 **Biswadip Das** (GitHub Username: Biswa04)
+
+---
+
+*This project is created for educational and learning purposes.*
